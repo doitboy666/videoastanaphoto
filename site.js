@@ -25,3 +25,9 @@ if(form)form.addEventListener('submit',e=>{
 ${d.get('msg')}`;
   location.href='https://wa.me/77784714585?text='+encodeURIComponent(txt.trim());
 });
+// AI reels: play only while on screen
+const aiv=document.querySelectorAll('.ai-card video');
+if(aiv.length&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{threshold:.4});
+  aiv.forEach(v=>io.observe(v));
+}
