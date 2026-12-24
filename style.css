@@ -206,3 +206,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 
 .alist a{text-decoration:none;display:block}
 .alist img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:12px}
 .alist a:hover strong{color:var(--gold)}
+.qa h3{font:700 19px/1.35 var(--body);letter-spacing:0;margin:26px 0 6px}
+.qa .related{margin:20px 0}
+.qa h2{scroll-margin-top:90px}
