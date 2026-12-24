@@ -175,3 +175,34 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 
 @media(max-width:600px){.ai-row{height:min(420px,56vh)}}
 @media(prefers-reduced-motion:reduce){.ai-tag{animation:none}.ai-card{transition:none}}
 .ai-card.wide figcaption{inset:0 0 auto;padding:12px 14px 36px 58px;background:linear-gradient(180deg,rgba(30,20,36,.85),transparent)}
+
+/* works */
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.works video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:14px;background:var(--deep)}
+.works figcaption{margin-top:10px;font-weight:700}
+
+/* articles */
+.art{padding-top:104px}
+.art article{padding-bottom:40px}
+.art .top{padding-top:24px}
+.art .top h1{margin-bottom:14px}
+.art .top h2{margin:56px 0 20px}
+.art h1{font-size:clamp(26px,4vw,44px);font-weight:800;margin-bottom:18px;overflow-wrap:break-word}
+.art .lead{font-size:clamp(18px,1.8vw,21px)}
+.art .by,.art .src{color:var(--mute);font-size:15px}
+.art .src{margin-top:28px}
+.art article>.wrap>img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:8px 0 28px}
+.art .prose h2{font-size:clamp(21px,2.6vw,28px);margin:40px 0 14px}
+.art .prose ul,.art .prose ol{padding-left:24px;margin-bottom:18px;display:grid;gap:10px}
+.art .prose li::marker{color:var(--gold)}
+.art blockquote{border-left:3px solid var(--gold);background:var(--deep);border-radius:0 10px 10px 0;padding:16px 20px;margin:0 0 14px}
+.tbl{overflow-x:auto;margin-bottom:20px}
+.tbl table{border-collapse:collapse;width:100%;font-size:16px}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid rgba(242,233,220,.15)}
+.tbl th{color:var(--gold)}
+.art .pricebox{margin-top:36px}
+.art .pricebox p{margin:0}
+.alist{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.alist a{text-decoration:none;display:block}
+.alist img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:12px}
+.alist a:hover strong{color:var(--gold)}
